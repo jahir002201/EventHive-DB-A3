@@ -63,7 +63,7 @@ ERD link: https://drawsql.app/teams/md-jahirul-workspace/diagrams/eventhive
 
 ## Viva Video
 
-Video link:
+Video link: https://drive.google.com/drive/folders/1b22ui3KnEaqwCNftphVqYgJOk0O6Cx_n?usp=sharing
 
 ## Conclusion
 
