@@ -52,7 +52,7 @@ Stores ticket booking information.
 
 ## ERD
 
-ERD link:
+ERD link: https://drawsql.app/teams/md-jahirul-workspace/diagrams/eventhive
 
 ## SQL Queries Explanation
 
